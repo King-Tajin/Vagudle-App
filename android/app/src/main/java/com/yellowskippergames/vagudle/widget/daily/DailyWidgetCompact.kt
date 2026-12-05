@@ -139,7 +139,7 @@ private fun StatusRow(
     scale: WidgetScale,
     zoneWidth: Dp,
 ) {
-    val (rankText, rankFontSize) = rankInfo(context, data.rank, scale)
+    val [rankText, rankFontSize] = rankInfo(context, data.rank, scale)
     val reservedWidth =
         8.dp.scaled(scale.visual) * 2 +
             5.6f.dp.scaled(scale.visual) +
