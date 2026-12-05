@@ -120,7 +120,10 @@ internal fun rankInfo(
             val fontSize = if (position >= 1000) highRankFontSize else baseFontSize
             context.getString(R.string.widget_rank_number, position) to fontSize.scaled(scale)
         }
+
         DailyWidgetRankStatus.NO_USERNAME,
         DailyWidgetRankStatus.GUEST,
-        -> "???" to baseFontSize.scaled(scale)
+        -> {
+            "???" to baseFontSize.scaled(scale)
+        }
     }

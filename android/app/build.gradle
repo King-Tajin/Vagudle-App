@@ -3,7 +3,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 plugins {
     alias libs.plugins.android.application
     alias libs.plugins.jetbrains.kotlin.plugin.compose
-    alias libs.plugins.jlleitschuh.gradle.ktlint
+    alias libs.plugins.ktrs.ktlint
 }
 
 ktlint {

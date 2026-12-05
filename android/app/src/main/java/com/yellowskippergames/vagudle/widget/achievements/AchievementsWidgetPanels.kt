@@ -68,7 +68,8 @@ private fun rightPanel(
                 subtitle = message.subtitle,
             )
         }
-        data.isComplete ->
+
+        data.isComplete -> {
             RightPanel(
                 label = context.getString(R.string.widget_achievements_complete),
                 title = data.nextUpTitle,
@@ -77,6 +78,8 @@ private fun rightPanel(
                 valueColor = SOLVED_GREEN,
                 barFraction = 1f,
             )
+        }
+
         data.hasCounter -> {
             val progress = data.nextUpProgress ?: 0
             val target = data.nextUpTarget ?: 1
@@ -88,12 +91,14 @@ private fun rightPanel(
                 barFraction = progress.toFloat() / target,
             )
         }
-        else ->
+
+        else -> {
             RightPanel(
                 label = context.getString(R.string.widget_achievements_still_locked),
                 title = data.nextUpTitle,
                 titleColor = TEXT_WHITE,
             )
+        }
     }
 }
 

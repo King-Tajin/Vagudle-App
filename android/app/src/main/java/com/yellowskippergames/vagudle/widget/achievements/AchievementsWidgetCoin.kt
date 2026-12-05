@@ -58,11 +58,15 @@ internal fun coinModel(
     val data = viewState.data
     val label = context.getString(R.string.achievements_widget_label)
     return when (data) {
-        null if viewState.setupFailed ->
+        null if viewState.setupFailed -> {
             CoinModel(context.getString(R.string.widget_achievements_retry), 0f, NOT_PLAYED_RED_ARGB, label)
-        null ->
+        }
+
+        null -> {
             CoinModel(context.getString(R.string.widget_achievements_tap), 0f, PLAQUE_BORDER_ARGB, label)
-        else ->
+        }
+
+        else -> {
             CoinModel(
                 countText =
                     context.getString(
@@ -79,6 +83,7 @@ internal fun coinModel(
                         data.totalAchievements,
                     ),
             )
+        }
     }
 }
 
