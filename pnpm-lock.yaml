@@ -203,6 +203,9 @@ importers:
       '@capacitor/browser':
         specifier: ^9.0.2
         version: 9.0.2(@capacitor/core@9.0.0)
+      '@capacitor/calendar':
+        specifier: ^2.0.0
+        version: 2.0.0(@capacitor/core@9.0.0)
       '@capacitor/core':
         specifier: ^9.0.0
         version: 9.0.0
@@ -279,6 +282,11 @@ packages:
 
   '@capacitor/browser@9.0.2':
     resolution: {integrity: sha512-de2tcCwO1f9ITlTJ1oK8kO4zdyMHuvR39g4gMXC3jTeuazg4ckUnU3k8CgPnGAUsZSrkIA4LYmdIECQggilDvQ==}
+    peerDependencies:
+      '@capacitor/core': '>=9.0.0'
+
+  '@capacitor/calendar@2.0.0':
+    resolution: {integrity: sha512-eiULoxB191FXOGP8kNUkMgYRZxZ3NeJSuEkBGVsZgyhXBhgFKwhvp7nZN72IhCJkQpOXLNlizUKGcF9Fw3Ob7A==}
     peerDependencies:
       '@capacitor/core': '>=9.0.0'
 
@@ -861,6 +869,10 @@ snapshots:
       '@capacitor/core': 9.0.0
 
   '@capacitor/browser@9.0.2(@capacitor/core@9.0.0)':
+    dependencies:
+      '@capacitor/core': 9.0.0
+
+  '@capacitor/calendar@2.0.0(@capacitor/core@9.0.0)':
     dependencies:
       '@capacitor/core': 9.0.0
 
