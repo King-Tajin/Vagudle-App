@@ -187,44 +187,44 @@ importers:
     dependencies:
       '@capacitor-firebase/app':
         specifier: ^8.7.0
-        version: 8.7.0(@capacitor/core@9.0.0)
+        version: 8.7.0(@capacitor/core@9.1.0)
       '@capacitor-firebase/authentication':
         specifier: ^8.7.0
-        version: 8.7.0(@capacitor/core@9.0.0)
+        version: 8.7.0(@capacitor/core@9.1.0)
       '@capacitor-firebase/crashlytics':
         specifier: ^8.7.0
-        version: 8.7.0(@capacitor/core@9.0.0)
+        version: 8.7.0(@capacitor/core@9.1.0)
       '@capacitor/android':
-        specifier: ^9.0.0
-        version: 9.0.0(@capacitor/core@9.0.0)
+        specifier: ^9.1.0
+        version: 9.1.0(@capacitor/core@9.1.0)
       '@capacitor/app':
         specifier: ^9.0.2
-        version: 9.0.2(@capacitor/core@9.0.0)
+        version: 9.0.2(@capacitor/core@9.1.0)
       '@capacitor/browser':
         specifier: ^9.0.2
-        version: 9.0.2(@capacitor/core@9.0.0)
+        version: 9.0.2(@capacitor/core@9.1.0)
       '@capacitor/calendar':
         specifier: ^2.0.0
-        version: 2.0.0(@capacitor/core@9.0.0)
+        version: 2.0.0(@capacitor/core@9.1.0)
       '@capacitor/core':
-        specifier: ^9.0.0
-        version: 9.0.0
+        specifier: ^9.1.0
+        version: 9.1.0
       '@capacitor/haptics':
         specifier: 9.0.0
-        version: 9.0.0(@capacitor/core@9.0.0)
+        version: 9.0.0(@capacitor/core@9.1.0)
       '@capacitor/local-notifications':
         specifier: ^9.0.0
-        version: 9.0.0(@capacitor/core@9.0.0)
+        version: 9.0.0(@capacitor/core@9.1.0)
       '@capacitor/network':
         specifier: ^9.0.2
-        version: 9.0.2(@capacitor/core@9.0.0)
+        version: 9.0.2(@capacitor/core@9.1.0)
       '@capacitor/share':
         specifier: ^9.0.2
-        version: 9.0.2(@capacitor/core@9.0.0)
+        version: 9.0.2(@capacitor/core@9.1.0)
     devDependencies:
       '@capacitor/cli':
-        specifier: ^9.0.0
-        version: 9.0.0
+        specifier: ^9.1.0
+        version: 9.1.0
       '@prettier/plugin-xml':
         specifier: ^3.4.2
         version: 3.4.2(prettier@3.10.2)
@@ -270,10 +270,10 @@ packages:
       firebase:
         optional: true
 
-  '@capacitor/android@9.0.0':
-    resolution: {integrity: sha512-Utw6UPfVUytTRgcaN7ijBci8YJGLqQnzpvfYIvmSwjm/3h4i9AHoUNlae+rlCoDbgXfVTYpoCkH9Z+hthLZDmQ==}
+  '@capacitor/android@9.1.0':
+    resolution: {integrity: sha512-aP5oOStCT8VkeZBvKRnQ9Ovv7hRX/1HhV1Any3B/0msJ2e2IEVP2O60wLy5jExCKKHIrovh3HnNhZpOgKFbNrQ==}
     peerDependencies:
-      '@capacitor/core': ^9.0.0
+      '@capacitor/core': ^9.1.0
 
   '@capacitor/app@9.0.2':
     resolution: {integrity: sha512-uTlqFQC+bEBcTyH04CuxlObCEpM4vckKTsydJmt7jZViKv/+j1unhqIRI85EPB7DBnEDq+mfJBKksvdEEfJMqA==}
@@ -290,13 +290,13 @@ packages:
     peerDependencies:
       '@capacitor/core': '>=9.0.0'
 
-  '@capacitor/cli@9.0.0':
-    resolution: {integrity: sha512-TrhLREreSMRntQeQd2vNJRgj8JkI6oELhjvSYQihA9Otjek76gd+gbG248+xKUBXwb0q6YDm+eRceC+KnFDbIg==}
+  '@capacitor/cli@9.1.0':
+    resolution: {integrity: sha512-LDF8k3b3TMteE8NWwZSk+smQhMOf/sVV3AprVMvZoWKyvB4251Ktv1XidkJZkG+WDq2X1QruaxFhOOHZPiHcBQ==}
     engines: {node: '>=24.0.0'}
     hasBin: true
 
-  '@capacitor/core@9.0.0':
-    resolution: {integrity: sha512-LbXWyB/KpqpKUxabIkhEK7KRjkNXaX8IBwm5zQyCpDbL2FAS6XNGmfyoSl+X6Mg4+z5XUYJXWYO3GAVx5QZRMQ==}
+  '@capacitor/core@9.1.0':
+    resolution: {integrity: sha512-vX7+XBqmgvg3y2ouMonbKV22lix8+L0kVMKzKL/Hb/UZ+iM9Nsku3UuTc/acin2G2StFMD9Q38qWkFhCfn67cw==}
 
   '@capacitor/haptics@9.0.0':
     resolution: {integrity: sha512-WQCYaUm8Mq84JeB7vhfnChZuNjSZsTMa8hYRNhsEVwPKCuToMx3kKe3E2l6p21PjA1eeaEpbG2WXIf3uXjhIbw==}
@@ -848,35 +848,35 @@ packages:
 
 snapshots:
 
-  '@capacitor-firebase/app@8.7.0(@capacitor/core@9.0.0)':
+  '@capacitor-firebase/app@8.7.0(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
-  '@capacitor-firebase/authentication@8.7.0(@capacitor/core@9.0.0)':
+  '@capacitor-firebase/authentication@8.7.0(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
-  '@capacitor-firebase/crashlytics@8.7.0(@capacitor/core@9.0.0)':
+  '@capacitor-firebase/crashlytics@8.7.0(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
-  '@capacitor/android@9.0.0(@capacitor/core@9.0.0)':
+  '@capacitor/android@9.1.0(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
-  '@capacitor/app@9.0.2(@capacitor/core@9.0.0)':
+  '@capacitor/app@9.0.2(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
-  '@capacitor/browser@9.0.2(@capacitor/core@9.0.0)':
+  '@capacitor/browser@9.0.2(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
-  '@capacitor/calendar@2.0.0(@capacitor/core@9.0.0)':
+  '@capacitor/calendar@2.0.0(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
-  '@capacitor/cli@9.0.0':
+  '@capacitor/cli@9.1.0':
     dependencies:
       '@ionic/cli-framework-output': 2.2.8
       '@ionic/utils-subprocess': 3.0.1
@@ -900,25 +900,25 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@capacitor/core@9.0.0':
+  '@capacitor/core@9.1.0':
     dependencies:
       tslib: 2.9.1
 
-  '@capacitor/haptics@9.0.0(@capacitor/core@9.0.0)':
+  '@capacitor/haptics@9.0.0(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
-  '@capacitor/local-notifications@9.0.0(@capacitor/core@9.0.0)':
+  '@capacitor/local-notifications@9.0.0(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
-  '@capacitor/network@9.0.2(@capacitor/core@9.0.0)':
+  '@capacitor/network@9.0.2(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
-  '@capacitor/share@9.0.2(@capacitor/core@9.0.0)':
+  '@capacitor/share@9.0.2(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 9.0.0
+      '@capacitor/core': 9.1.0
 
   '@ionic/cli-framework-output@2.2.8':
     dependencies:
